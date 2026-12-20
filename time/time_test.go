@@ -4,6 +4,7 @@ import (
 	"testing"
 	"time"
 
+	"github.com/bits-engine/bits-ecs/common/workerpool"
 	"github.com/bits-engine/bits-ecs/resource"
 	"github.com/bits-engine/bits-ecs/world"
 	"github.com/stretchr/testify/assert"
@@ -14,7 +15,7 @@ func areTimesClose(t1, t2 time.Time, margin time.Duration) bool {
 }
 
 func TestTime_System(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 1})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(2)})
 	timeType, _ := RegisterTime(w)
 	tm, _ := resource.Get(w.RS(), timeType)
 

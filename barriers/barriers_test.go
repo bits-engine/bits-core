@@ -3,6 +3,7 @@ package barriers
 import (
 	"testing"
 
+	"github.com/bits-engine/bits-ecs/common/workerpool"
 	"github.com/bits-engine/bits-ecs/world"
 	"github.com/stretchr/testify/assert"
 )
@@ -29,7 +30,7 @@ func (s *stopSys) Run(w *world.World) {
 }
 
 func TestBarriers_Registration(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 4})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(4)})
 
 	res := make(chan string, 100)
 

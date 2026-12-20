@@ -3,6 +3,7 @@ package events
 import (
 	"testing"
 
+	"github.com/bits-engine/bits-ecs/common/workerpool"
 	"github.com/bits-engine/bits-ecs/resource"
 	"github.com/bits-engine/bits-ecs/world"
 	"github.com/stretchr/testify/assert"
@@ -50,7 +51,7 @@ func TestEvents_Swap(t *testing.T) {
 }
 
 func TestEvents_SystemSwap(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 1})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(2)})
 	eventType, _ := RegisterEvents[int](w)
 	events, _ := resource.Get(w.RS(), eventType)
 

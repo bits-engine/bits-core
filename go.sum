@@ -1,5 +1,7 @@
 github.com/bits-engine/bits-ecs v0.1.0 h1:Mj+hbyVTDaqadJP/PnFiRAIYal61i+BdWdh9G0zu+oM=
 github.com/bits-engine/bits-ecs v0.1.0/go.mod h1:jzd6b7hiym4eN9clCSR6GWEigEFB/zQj6uH9Uif8eMM=
+github.com/bits-engine/bits-ecs v0.2.0 h1:J3FQiaYcbxNsYLYa3dkKbu/KDhn6aAtMfcW84xgqvy4=
+github.com/bits-engine/bits-ecs v0.2.0/go.mod h1:jzd6b7hiym4eN9clCSR6GWEigEFB/zQj6uH9Uif8eMM=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=

@@ -3,7 +3,7 @@ module github.com/bits-engine/bits-core
 go 1.26.5
 
 require (
-	github.com/bits-engine/bits-ecs v0.1.0
+	github.com/bits-engine/bits-ecs v0.2.0
 	github.com/stretchr/testify v1.11.1
 )
 

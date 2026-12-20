@@ -4,6 +4,7 @@ import (
 	"testing"
 
 	"github.com/bits-engine/bits-core/inheritance"
+	"github.com/bits-engine/bits-ecs/common/workerpool"
 	"github.com/bits-engine/bits-ecs/component"
 	"github.com/bits-engine/bits-ecs/world"
 	"github.com/stretchr/testify/assert"
@@ -11,7 +12,7 @@ import (
 )
 
 func TestInheritance_AddRemove(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 2})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(2)})
 
 	inheritanceTypes := inheritance.Register(w)
 
@@ -63,7 +64,7 @@ func TestInheritance_AddRemove(t *testing.T) {
 }
 
 func TestInheritance_ParentChange(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 2})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(2)})
 
 	inheritanceTypes := inheritance.Register(w)
 

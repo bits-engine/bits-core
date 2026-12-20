@@ -5,6 +5,7 @@ import (
 
 	"github.com/bits-engine/bits-core/gmath"
 	"github.com/bits-engine/bits-core/inheritance"
+	"github.com/bits-engine/bits-ecs/common/workerpool"
 	"github.com/bits-engine/bits-ecs/component"
 	"github.com/bits-engine/bits-ecs/entity"
 	"github.com/bits-engine/bits-ecs/world"
@@ -29,7 +30,7 @@ func TestTransform_Combine(t *testing.T) {
 }
 
 func TestTransform_CombintationSystem(t *testing.T) {
-	w := world.New(&world.Conf{WorkersCount: 2})
+	w := world.New(&world.Conf{WorkerPool: workerpool.NewDefaultWorkerPool(2)})
 
 	inheritanceTypes := inheritance.Register(w)
 	globalTransformType := component.Register[GlobalTransform](w.CS())
